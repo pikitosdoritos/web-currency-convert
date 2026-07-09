@@ -184,5 +184,5 @@ function handleConvert(e) {
 function convert(value, from, to) {
     const converted = (value / rates[from]) * rates[to]
     
-    return converted
+    return converted.toFixed(2)
 }
