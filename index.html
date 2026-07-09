@@ -16,15 +16,37 @@
 
 
         <div class="row">
-            <label for="amount">Choose currency and input an amount</label>
             <div class="column">
-                <input type="number" name="amount" id="amount">
-                <select name="currency" id="currency"></select>
+                <label for="amount">Choose currency and input an amount</label>
+
+                <div class="row">
+                    <input type="number" name="amount" id="amount">
+                    <hr>
+                    <select name="currency" id="currency">
+                        <option value="uah" title="Ukrainian Hryvnia">UAH</option>
+                        <option value="usd" title="United States Dollar">USD</option>
+                        <option value="eur" title="Euro">EUR</option>
+                        <option value="gbp" title="British Pound">GBP</option>
+                        <option value="jpy" title="Japanese Yen">JPY</option>
+                        <option value="aud" title="Australian Dollar">AUD</option>
+                    </select>
+                </div>
             </div>
 
             <div class="column">
                 <label>Result</label>
-                <output name="res"></output>
+                <div class="row">
+                    <input type="number" name="res" id="res" readonly>
+                    <hr>
+                    <select name="currency" id="currency">
+                        <option value="uah" title="Ukrainian Hryvnia">UAH</option>
+                        <option value="usd" title="United States Dollar">USD</option>
+                        <option value="eur" title="Euro">EUR</option>
+                        <option value="gbp" title="British Pound">GBP</option>
+                        <option value="jpy" title="Japanese Yen">JPY</option>
+                        <option value="aud" title="Australian Dollar">AUD</option>
+                    </select>
+                </div>
             </div>
         </div>
 

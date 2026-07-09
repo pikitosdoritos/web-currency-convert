@@ -9,24 +9,56 @@ form {
     display: grid;
     justify-content: center;
     align-content: center;
+    text-align: center;
+}
+
+form>.row {
+    gap: 30px;
+}
+
+.column>.row {
+    border: 1px solid black;
+    gap: 3px;
 }
 
 .row {
     display: flex;
-    gap: 30px;
 }
 
 .column {
     display: grid;
     flex-grow: 1;
+    gap: 10px;
 }
 
 input {
     width: 120px;
+    border: none;
+    outline: none;
+}
+
+::-webkit-outer-spin-button,
+::-webkit-inner-spin-button {
+    appearance: none;
 }
 
 output {
     border-bottom: 1px solid black;
+}
+
+hr {
+    margin: 0;
+    height: 10px;
+    align-self: center;
+    width: 1px;
+    border: none;
+    background-color: black;
+}
+
+select {
+    flex-grow: 1;
+    border: none;
+    outline: none;
 }
 
 .convert-btn {
