@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form {
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+}
+
+.column {
+    display: grid;
+    flex-grow: 1;
+}
+
+input {
+    width: 120px;
+}
+
+output {
+    border-bottom: 1px solid black;
+}
+
+.convert-btn {
+    display: block;
+    margin: 100px auto;
+    width: 150px;
+}
